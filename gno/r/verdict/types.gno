@@ -2,7 +2,7 @@ package verdict
 
 import (
 	"gno.land/p/nt/avl/v0"
-	"gno.land/p/verdict/fpmm"
+	"gno.land/p/nym-verdict001/fpmm"
 )
 
 const (

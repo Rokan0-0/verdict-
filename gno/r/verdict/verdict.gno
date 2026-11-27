@@ -8,7 +8,7 @@ import (
 	"time"
 
 	"gno.land/p/nt/avl/v0"
-	"gno.land/p/verdict/fpmm"
+	"gno.land/p/nym-verdict001/fpmm"
 )
 
 // CreateMarket deploys a new permissionless binary prediction market and seeds

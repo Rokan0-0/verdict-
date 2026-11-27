@@ -106,6 +106,6 @@ export type AppMode = "demo" | "live";
 export const DEFAULT_NETWORK: NetworkConfig = {
   chainId: "onyx-1",
   rpcUrl: "https://rpc.onyx.testnets.gno.land:443",
-  realmPath: "gno.land/r/verdict/verdict",
+  realmPath: "gno.land/r/nym-verdict001/verdict",
   gnowebBase: "https://onyx.testnets.gno.land",
 };

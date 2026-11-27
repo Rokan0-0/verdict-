@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"strings"
 
-	"gno.land/p/verdict/fpmm"
+	"gno.land/p/nym-verdict001/fpmm"
 )
 
 func renderOddsChartMarkdown(pts []pricePoint, yesProbBps int64, status MarketStatus, outcome Outcome) string {

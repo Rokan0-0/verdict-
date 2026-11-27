@@ -11,6 +11,7 @@ web/.vite/
 *.pem
 gnokey-home/
 profiles.toml
+LOCAL_NOTES.md
 
 # Go / Gno local artifacts
 *.out
