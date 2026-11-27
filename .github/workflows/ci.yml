@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  gno:
+    name: Gno Lint & Test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.23"
+
+      - name: Clone & install Gno v1.8.0-rc.1
+        run: |
+          git clone --depth 1 --branch v1.8.0-rc.1 https://github.com/gnolang/gno.git "$HOME/gno-src"
+          cd "$HOME/gno-src/gnovm"
+          go install ./cmd/gno
+          echo "GNOROOT=$HOME/gno-src" >> "$GITHUB_ENV"
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+
+      - name: Check gno fmt
+        run: |
+          out=$(gno fmt -d ./gno)
+          if [ -n "$out" ]; then
+            echo "$out"
+            exit 1
+          fi
+
+      - name: Run gno lint
+        run: gno lint -v -C ./gno ./...
+
+      - name: Run gno test
+        run: gno test -v -C ./gno ./...
+
+  web:
+    name: Web Build & Typecheck
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./web
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install & build
+        run: |
+          npm install
+          npm run build

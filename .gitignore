@@ -1,0 +1,19 @@
+# Node / Web frontend
+node_modules/
+web/dist/
+web/.vite/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+gnokey-home/
+profiles.toml
+
+# Go / Gno local artifacts
+*.out
+*.exe
+.DS_Store
+Thumbs.db
