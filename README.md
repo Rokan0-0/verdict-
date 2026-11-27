@@ -12,6 +12,13 @@ Permissionless binary prediction markets on **Gno.land** (`onyx-1` testnet / `gn
 - [docs/architecture.md](file:///C:/Users/dport/.gemini/antigravity/scratch/verdict/docs/architecture.md) — CPMM math, banker solvency invariants, security model, and `onyx-1` deployment guide
 - [.github/workflows/ci.yml](file:///C:/Users/dport/.gemini/antigravity/scratch/verdict/.github/workflows/ci.yml) — Automated `gno fmt`, `gno lint`, `gno test`, and `web` build checks
 
+## Live `onyx-1` Deployment
+
+- **Namespace:** `nym-verdict001` (`g1ugmldtnk0l2xvk64dnewt3pr8r5pxggkraayat`, reg tx `WwSpiDzVGNNxVyp1AftBtm/Ljr2JxYoPwMSCwjKRwqg=`, height `1457266`)
+- **`p/fpmm`:** `gno.land/p/nym-verdict001/fpmm` (tx `WIiuanu67Jar9/I8jKJ0EhU/Q8bJKmt7ilR5nkU8/Ps=`, height `1457502`, status `live`)
+- **`r/verdict`:** `gno.land/r/nym-verdict001/verdict` (tx `b9IcrRtI8cLfc3tK4sp7XTeupGvcusx/iHw011PfBFc=`, height `1459153`, status `live`, realm addr `g1y3dq54ykglx824454j5xhwa05xcpqgwwyuvuqj`)
+- **Live `gnoweb` UI:** https://onyx.testnets.gno.land/r/nym-verdict001/verdict
+
 ## Quickstart
 
 ### 1. Run Gno Lint & Tests
