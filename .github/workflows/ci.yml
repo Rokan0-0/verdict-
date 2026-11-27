@@ -25,12 +25,7 @@ jobs:
           echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
 
       - name: Check gno fmt
-        run: |
-          out=$(gno fmt -d ./gno)
-          if [ -n "$out" ]; then
-            echo "$out"
-            exit 1
-          fi
+        run: gno fmt -diff ./gno
 
       - name: Run gno lint
         run: gno lint -v -C ./gno ./...
