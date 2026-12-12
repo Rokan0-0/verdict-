@@ -2,6 +2,9 @@
 node_modules/
 web/dist/
 web/.vite/
+video/node_modules/
+video/out/
+video/raw_clips/
 
 # Environment & secrets
 .env

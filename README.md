@@ -12,6 +12,13 @@ Permissionless binary prediction markets on **Gno.land** (`onyx-1` testnet / `gn
 - [docs/architecture.md](file:///C:/Users/dport/.gemini/antigravity/scratch/verdict/docs/architecture.md) — CPMM math, banker solvency invariants, security model, and `onyx-1` deployment guide
 - [.github/workflows/ci.yml](file:///C:/Users/dport/.gemini/antigravity/scratch/verdict/.github/workflows/ci.yml) — Automated `gno fmt`, `gno lint`, `gno test`, and `web` build checks
 
+## Live `gnoland-1` Mainnet Deployment
+
+- **Namespace:** `nym-verdict001` (`g1ugmldtnk0l2xvk64dnewt3pr8r5pxggkraayat`, reg tx `N/mQegrrLs8fQ/Y3tkhjrplEZ9if7JVeaalDfe49V/0=`, height `2240067`)
+- **`p/fpmm`:** `gno.land/p/nym-verdict001/fpmm` (tx `fhoK/mlwcvju/RPrCvwQe2Y8tyKgFbPuDwFX0oTFwW8=`, height `2240073`)
+- **`r/verdict`:** `gno.land/r/nym-verdict001/verdict` (tx `uFWAzT1n8tsNZAM4hfQQ7+DG+bkXmSS3zBh9a7bvm48=`, height `2240110`)
+- **Mainnet `gnoweb` URL:** https://gno.land/r/nym-verdict001/verdict
+
 ## Live `onyx-1` Deployment
 
 - **Namespace:** `nym-verdict001` (`g1ugmldtnk0l2xvk64dnewt3pr8r5pxggkraayat`, reg tx `WwSpiDzVGNNxVyp1AftBtm/Ljr2JxYoPwMSCwjKRwqg=`, height `1457266`)
